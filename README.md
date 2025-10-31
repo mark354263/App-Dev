@@ -32,4 +32,5 @@ It’s available in multiple languages with subtitles and dubbing options.
 ---
 
 ## 🖼️ Poster
-![Alice in Borderland Poster](https://upload.wikimedia.org/wikipedia/en/9/90/Alice_in_Borderland_poster.jpg)
+![Alice in Borderland Poster]([)](https://images.justwatch.com/poster/253109058/s718/alice-in-borderland.jpg)
+
