@@ -32,5 +32,6 @@ It’s available in multiple languages with subtitles and dubbing options.
 ---
 
 ## 🖼️ Poster
-![Alice in Borderland Poster]([)](https://images.justwatch.com/poster/253109058/s718/alice-in-borderland.jpg)
+![Alice in Borderland Poster](https://images.justwatch.com/poster/253109058/s718/alice-in-borderland.jpg)
+
 
